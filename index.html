@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>El juego de las 3 puertas</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main id="juego">
+
+        <!-- PANTALLA INICIAL -->
+        <section id="inicio">
+            <h1>🚪 EL JUEGO DE LAS 3 PUERTAS 🚪</h1>
+
+            <p class="subtitulo">
+                Detrás de una de estas puertas hay un premio increíble...
+            </p>
+
+            <p>Solo puedes elegir una.</p>
+
+            <div class="puertas">
+
+                <button class="puerta" onclick="elegirPuerta(1)">
+                    <span class="numero">1</span>
+                </button>
+
+                <button class="puerta" onclick="elegirPuerta(2)">
+                    <span class="numero">2</span>
+                </button>
+
+                <button class="puerta" onclick="elegirPuerta(3)">
+                    <span class="numero">3</span>
+                </button>
+
+            </div>
+        </section>
+
+
+        <!-- PANTALLA DEL RESULTADO -->
+        <section id="resultado" class="oculto">
+
+            <h1 id="tituloResultado"></h1>
+
+            <p id="textoResultado"></p>
+
+            <div id="suspense" class="oculto">
+                <p>🥁</p>
+                <p>🥁</p>
+                <p>🥁</p>
+            </div>
+
+            <h2 id="premio" class="oculto">
+                🍕 ¡HAS GANADO LA OPORTUNIDAD DE INVITARME A COMER! 🍔
+            </h2>
+
+            <div id="botonesFinales" class="oculto">
+
+                <button id="aceptar" onclick="aceptar()">
+                    😭 ACEPTO MI DESTINO
+                </button>
+
+                <button id="rechazar">
+                    ❌ RECHAZAR
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
